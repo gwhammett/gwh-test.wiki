@@ -6,4 +6,4 @@ Testing Math, here is an integral:
 
   G = \alpha \int dx \, f(x)
 
-Where :math:`\alpha` is a coefficient.  It appears to work fine.  The preview in the web-based editor in github doesn't show the typeset math (just the equivalent LaTeX), but after committing this file, the typeset math is displayed by the github wiki viewer.
+Where :math:`\alpha` is a coefficient.  On Bitbucket, this works fine.  The preview in the web-based editor in Bitbucket doesn't show the typeset math (just the equivalent LaTeX), but after committing this file, the typeset math is displayed by the Bitbucket wiki viewer.  But in github, it doesn't work.
